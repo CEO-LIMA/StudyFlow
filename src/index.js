@@ -57,7 +57,7 @@ const gerenciarCliqueLista = (e) => {
     renderizarTarefas();
   }
 
-  if(e.tareget.type === "checkbox") {
+  if(e.target.type === "checkbox") {
     alternarStatusTarefa(idTarefa);
     renderizarTarefas();
   }

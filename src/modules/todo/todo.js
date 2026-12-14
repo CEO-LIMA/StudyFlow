@@ -1,6 +1,6 @@
 let listaDetarefasArray = [];
 
-export const getTarefas = () => [listaDetarefasArray];
+export const getTarefas = () => [...listaDetarefasArray];
 
 export const adicionarTarefa = (textoBruto = "") => {
     // -> Validar se o campo não está vazio (remover espaços com .trim()).
@@ -28,6 +28,7 @@ export const alternarStatusTarefa = (id)  => {
 }
 
 export const removerTarefa = (id) => {
+    console.log("Chegou no delete:", id)
     listaDetarefasArray = listaDetarefasArray.filter((tarefa) => tarefa.id !== id);
     return;
 };

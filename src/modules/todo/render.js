@@ -18,29 +18,14 @@ export const renderizarTarefas = () => {
     // Cria e configura o botão
     let buttonDelete = document.createElement("button");
     buttonDelete.textContent = "X";
-    // Evento de delete com filter
     buttonDelete.classList.add("btn-deletar");
-        removerTarefa(tarefa.id);
-        // Chama a função de Renderizar as Tarefas
-        renderizarTarefas();
 
     // [ ] PILAR 3: CONCLUIR TAREFA (UPDATE)
 
     // Cria o elemneto input
     let checkBoxConcluir = document.createElement("input");
-    novoItem.classList.add("todo-item");
     checkBoxConcluir.type = "checkbox";
     novoItem.classList.add("todo-item");
-    checkBoxConcluir.addEventListener("change", () =>{
-        // -> Alternar o estado (true/false) da propriedade de conclusão no objeto.
-        let tarefaEncontrada = listaDetarefasArray.find(item => item.id === tarefa.id);
-        if(tarefaEncontrada){
-            tarefaEncontrada.concluida = checkBoxConcluir.checked;
-        }
-        console.log(tarefaEncontrada)
-        // -> Injetar a estrutura na tela.
-        renderizarTarefas();
-    })
     novoItem.appendChild(checkBoxConcluir);
 
     // -> Aplicar o estilo visual de "concluído"
